@@ -3,7 +3,7 @@ import { createHmac } from "node:crypto";
 import type { Prefs } from "./gtm/types";
 import { recordTrace } from "./trace";
 
-const APP = process.env.APP_URL || "https://deelroomlive.onrender.com";
+const APP = process.env.APP_URL || "https://dealroomlive.onrender.com";
 
 export async function slackReply(prefs: Prefs | undefined, r: { from: string; company?: string; category: string; text: string; draft?: string | null }) {
   const url = prefs?.slackWebhook?.trim();

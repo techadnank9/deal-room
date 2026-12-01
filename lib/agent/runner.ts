@@ -19,7 +19,7 @@ import { bumpUsage, getWorkspace, listActiveWorkspaces, PLANS, usageThisMonth, w
 import { clearsPrecision, fitExamples, passesKeywords, sendable, targetingRules } from "../gtm/targeting";
 import { allMailboxes, bounceStats, cancelLeadOutbox, dueOutbox, enqueue, isSuppressed, listMailboxes, mailboxPause, markOut, pauseMailbox, saveInbound, sentMessages, sentTodayFrom, setMailboxCursor, suppress, type StoredMailbox } from "./store";
 
-export const APP_URL = process.env.APP_URL || "https://deelroomlive.onrender.com";
+export const APP_URL = process.env.APP_URL || "https://dealroomlive.onrender.com";
 
 type AgentState = { day: string; localDay?: string; found?: number; runs: number; lastSourceAt: number; rotation: number; lastDraftAt: number; lastPlanAt: number; lastInboxAt: Record<string, number>; log: { at: string; text: string }[] };
 const stateKey = (id: string) => `agent:${id}`;

@@ -49,7 +49,7 @@ export default function McpPage() {
   const [err, setErr] = useState<string | null>(null);
   const [open, setOpen] = useState<string>("claude");
   const [copied, setCopied] = useState<string | null>(null);
-  const base = typeof window === "undefined" ? "https://deelroomlive.onrender.com/api/mcp" : `${window.location.origin}/api/mcp`;
+  const base = typeof window === "undefined" ? "https://dealroomlive.onrender.com/api/mcp" : `${window.location.origin}/api/mcp`;
   const link = fresh ? `${base}?key=${fresh}` : null;
 
   async function make() {
