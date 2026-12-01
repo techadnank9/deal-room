@@ -1,6 +1,6 @@
 # TesterNinja: first design partner
 
-Live app: https://deelroomlive.onrender.com/login
+Live app: https://dealroomlive.onrender.com/login
 Login: `adnan@testerninja.com`. The password is in `deal-room/.env.local` (`TESTERNINJA_APP_PASSWORD`). Change it after you log in.
 Plan: Growth (2,000 contacts/month, 3 mailboxes), given free as our first design partner.
 
